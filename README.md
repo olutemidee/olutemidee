@@ -1,94 +1,121 @@
-
 # 👋 Hello, I'm Temidayo Israel Oluwalade
 
-👨‍💻 Software Developer | Data Analyst | IT Consultant | Vocational IT Trainer  
-🌍 Based in the UK 🇬🇧 | Passionate about digital transformation, data-driven solutions, and community impact  
-📧 Contact: olutemidee@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/YOUR_LINK)
+### Software Developer | Data Scientist | AI Practitioner | Technology Educator | Digital Innovation Consultant
+
+🇬🇧 United Kingdom
+
+I am a technology professional, educator and entrepreneur passionate about building practical digital solutions, applying data and artificial intelligence to real-world problems, and empowering individuals and organisations through technology.
+
+With over 10 years of experience spanning software development, data analytics, IT education, curriculum development and digital transformation, I combine technical expertise with a strong understanding of business, education and community needs.
+
+I hold an MSc in Data Science and Business Analytics from the University of Plymouth, an MSc in Information Technology, and a BSc in Physics Education. I also hold Qualified Teacher Status (QTS) in England.
+
+My interests include software engineering, applied AI, data science, civic technology, educational technology and technology-driven entrepreneurship.
 
 ---
 
-### 💡 About Me
+## 💡 Areas of Expertise
 
-I am a dynamic and results-driven Software Developer and Data Analyst with over **8 years of cross-functional experience** across government, private, education, and SME sectors. I specialize in designing scalable digital solutions, automating operational workflows, and transforming complex data into actionable insights.
+- **Software Engineering:** Web application development, backend systems, database design and API integration.
+- **Data Science & Analytics:** Data analysis, statistical modelling, business intelligence and data visualisation.
+- **Artificial Intelligence:** Machine learning, natural language processing and practical AI applications.
+- **Digital Transformation:** Technology consulting, business process automation and digital solutions for SMEs.
+- **Technology Education:** Computer Science teaching, Python programming, digital skills training and curriculum development.
+- **Research & Innovation:** Applied research, data-driven problem-solving and technology for social impact.
 
-Throughout my career, I have developed applications for **municipal councils, schools, churches, SMEs,** and **healthcare organizations**, helping them modernize operations and maximize efficiency. I am particularly passionate about civic technology, digital skills training, and empowering emerging markets through innovation.
+## 🛠️ Technology Stack
 
----
+**Programming Languages**
+- Python
+- JavaScript
+- PHP
+- SQL
+- R
 
-### 🔧 Technical Skills
+**Web Development**
+- HTML5
+- CSS3
+- JavaScript
+- Laravel
+- WordPress
+- Bootstrap
 
-- **Programming Languages**: PHP, JavaScript, Python, SQL, R
-- **Frameworks**: Laravel, WordPress (Plugins & Themes), Bootstrap
-- **Data Analytics & Visualization**: Power BI, Tableau, Matplotlib, Seaborn
-- **Machine Learning & NLP**: scikit-learn, TensorFlow, Hugging Face Transformers
-- **Databases**: MySQL, PostgreSQL, Microsoft SQL Server, SQLite
-- **Tools & Platforms**: Git, GitHub, Bitbucket, Microsoft 365, Trello, Jira
-- **Web Development**: HTML, CSS, JavaScript, PHP, Responsive Design
-- **Cloud & Hosting**: GitHub Pages, cPanel, Heroku
+**Data Science & Analytics**
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Power BI
+- Tableau
+- Scikit-learn
 
----
+**Artificial Intelligence & Machine Learning**
+- Machine Learning
+- Natural Language Processing
+- TensorFlow
+- Hugging Face
+- Generative AI applications
 
-### 🎯 Core Competencies
+**Databases**
+- MySQL
+- PostgreSQL
+- Microsoft SQL Server
+- SQLite
 
-- Software Application Development
-- Data Analysis, Visualization, and Reporting
-- Business Intelligence and Process Optimization
-- Loss Prevention Analytics for Retail and Government
-- Digital Transformation Consulting
-- Machine Learning and Natural Language Processing (NLP)
-- Agile Project Management and Collaborative Delivery
-- Training and Capacity Building in IT and Data Science
+**Tools & Platforms**
+- Git and GitHub
+- Bitbucket
+- Microsoft 365
+- Jira
+- Trello
 
----
+## 🚀 Selected Projects
 
-### 📌 Featured Projects
+### 🏛️ Property Tax Collection System
+Developed a digital property tax collection solution for Kuje Area Council, Abuja, Nigeria, supporting property billing and municipal revenue administration.
 
-- 💼 **Property Tax Collection System**  
-  Developed a scalable digital system for the Abuja Municipal Council to automate tax billing for over 250,000 properties during COVID-19, boosting independent revenue generation.
+### 🎓 School Admission and Registration Portal
+Developed a school management solution supporting admissions and course registration for Folek Royal Heritage Academy.
 
-- 🎓 **School Admission Portal**  
-  Built a comprehensive admission and course registration platform for Folek Royal Heritage Academy, enhancing user experience and operational efficiency.
+### ⛪ Church Management and Donation Platform
+Designed a digital platform to support membership administration, donations and event registration.
 
-- ⛪ **Church CRM and Donation Platform**  
-  Created a tailored church management system to manage membership, donations, and event registrations.
+### 🛒 SME Inventory and Sales Management
+Worked on a business application designed to support inventory tracking, sales administration and customer management for small businesses.
 
-- 🛒 **SME Inventory and Sales Management System**  
-  Designed a lightweight app to automate inventory tracking, sales management, and customer relationship handling for small businesses.
+### 🧠 AI and NLP in Healthcare Research
+Contributed to research involving machine learning, natural language processing and healthcare data analytics, exploring the application of AI to paediatric patient narratives.
 
-- 🧠 **Sentiment Analysis for Pediatric Health Research**  
-  Developed a machine learning pipeline for analyzing pediatric patient narratives using LLMs, contributing to a major research paper submitted to *The Lancet Child & Adolescent Health* (2024).
+## 🔬 Current Interests and Development
 
----
+- Developing practical AI-powered applications.
+- Building scalable software solutions for businesses and communities.
+- Exploring data science and machine learning applications.
+- Advancing civic technology and digital public services.
+- Developing educational technology and programming resources.
+- Supporting digital skills development and technology entrepreneurship.
 
-### 📈 What I'm Working On
+## 🎓 Education
 
-- Expanding civic tech solutions to improve municipal and community services
-- Exploring AI applications in customer experience and service optimization
-- Mentoring aspiring software developers and data analysts
-- Advancing skills in low-code/no-code automation with Microsoft Power Platform
+- **MSc Data Science and Business Analytics** – University of Plymouth, UK (2024).
+- **MSc Information Technology** – National Open University of Nigeria (2017).
+- **BSc Physics Education** – Obafemi Awolowo University, Nigeria (2009).
 
----
+## 🏆 Professional Qualifications
 
-### 🎓 Education
+- Qualified Teacher Status (QTS), England.
+- Cisco Certified Network Associate (CCNA).
+- Oracle Certified Associate (OCA).
+- Teachers Registration Council of Nigeria (TRCN).
 
-- MSc Data Science & Business Analytics – University of Plymouth, UK (2024)
-- MSc Information Technology – National Open University of Nigeria (2017)
-- BSc Physics Education – Obafemi Awolowo University, Nigeria (2009)
+## 🤝 Let's Connect
 
----
+I welcome opportunities for technology collaboration, software development, data science projects, AI research, digital innovation, mentoring and knowledge sharing.
 
-### 🏆 Certifications
+- 📧 Email: olutemidee@gmail.com
+- 💻 GitHub: [@olutemidee](https://github.com/olutemidee)
+- 🌐 Website: [TIT Technologies](https://tittechnologies.com)
+- 🔗 LinkedIn: [Temidayo Israel Oluwalade](https://www.linkedin.com/in/temidayo-israel-oluwalade/)
 
-- Cyber Security Certification (2025)
-- Emergency First Aid Certification (2025)
-- Google Digital Marketing Certificate (2021)
-- Cisco Certified Network Associate (CCNA) (2013)
-- Oracle Certified Associate (2012)
-
----
-
-### 🤝 Let's Connect
-I'm always open to collaborations, freelance opportunities, mentorship, and impact-driven digital initiatives. Feel free to reach out to discuss how we can work together!
-
-📧 olutemidee@gmail.com  
-🔗 [GitHub Projects](https://github.com/olutemidee) | 🔗 [LinkedIn Profile](https://linkedin.com/in/YOUR_LINK)
+**Building technology. Solving problems. Empowering people.**
